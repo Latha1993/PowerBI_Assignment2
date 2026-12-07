@@ -1,8 +1,5 @@
 # PowerBI_Assignment2
 Power BI Assignment 2 – DAX and Data Visualization
-# PowerBI_Assignment2
-
-## Power BI Assignment 2 – DAX & Data Visualization
 
 ### Project Overview
 This project is developed using Microsoft Power BI to analyze sales data and create interactive visualizations and dashboards. The project includes data import, data modeling, DAX calculations, and sales performance analysis.
